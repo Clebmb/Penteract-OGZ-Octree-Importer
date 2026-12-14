@@ -1,0 +1,47 @@
+{
+  "format": "penteract-plugin",
+  "manifestVersion": 2,
+  "id": "penteract.ogz",
+  "name": "OGZ Octree Importer",
+  "version": "1.0.0",
+  "summary": "Import a Cube 2, Sauerbraten or Platinum Arts Sandbox octree map at its true size, with its textures, models, sounds, lights, sky, fog and CubeScript.",
+  "author": { "name": "Penteract" },
+  "license": "MIT",
+  "icon": "icons/icon.png",
+  "tags": ["utility"],
+  "settings": [
+    {
+      "key": "gameFolder",
+      "label": "Game folder",
+      "type": "string",
+      "default": "",
+      "maxLength": 512,
+      "placeholder": "The folder that holds data/ and packages/, for example C:/Games/Sauerbraten"
+    },
+    {
+      "key": "previewSize",
+      "label": "Preview size",
+      "type": "choice",
+      "default": "320",
+      "choices": [
+        { "value": "320", "label": "320 pixels" },
+        { "value": "640", "label": "640 pixels" },
+        { "value": "1024", "label": "1024 pixels" }
+      ]
+    },
+    {
+      "key": "keepScriptText",
+      "label": "Keep the map's CubeScript text with the import",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "bakeLightmaps",
+      "label": "Use the map's baked lightmaps when they can be read",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "limits": { "mapEntries": 64, "tags": 2 },
+  "contributes": {}
+}
